@@ -1,0 +1,69 @@
+sample  0  TEST   label TUMOR  pred TUMOR     ok
+sample  1  train  label NORMAL pred NORMAL    ok
+sample  2  train  label TUMOR  pred TUMOR     ok
+sample  3  train  label NORMAL pred NORMAL    ok
+sample  4  TEST   label TUMOR  pred TUMOR     ok
+sample  5  train  label NORMAL pred NORMAL    ok
+sample  6  train  label TUMOR  pred TUMOR     ok
+sample  7  TEST   label NORMAL pred NORMAL    ok
+sample  8  train  label TUMOR  pred TUMOR     ok
+sample  9  train  label NORMAL pred NORMAL    ok
+sample 10  train  label TUMOR  pred TUMOR     ok
+sample 11  train  label NORMAL pred NORMAL    ok
+sample 12  TEST   label TUMOR  pred TUMOR     ok
+sample 13  train  label NORMAL pred NORMAL    ok
+sample 14  train  label TUMOR  pred TUMOR     ok
+sample 15  train  label NORMAL pred NORMAL    ok
+sample 16  train  label TUMOR  pred TUMOR     ok
+sample 17  TEST   label NORMAL pred NORMAL    ok
+sample 18  train  label TUMOR  pred TUMOR     ok
+sample 19  train  label NORMAL pred NORMAL    ok
+sample 20  TEST   label TUMOR  pred TUMOR     ok
+sample 21  TEST   label NORMAL pred NORMAL    ok
+sample 22  train  label TUMOR  pred TUMOR     ok
+sample 23  train  label NORMAL pred NORMAL    ok
+sample 24  TEST   label TUMOR  pred TUMOR     ok
+sample 25  train  label TUMOR  pred TUMOR     ok
+sample 26  train  label TUMOR  pred TUMOR     ok
+sample 27  train  label TUMOR  pred TUMOR     ok
+sample 28  TEST   label TUMOR  pred TUMOR     ok
+sample 29  train  label TUMOR  pred TUMOR     ok
+sample 30  train  label TUMOR  pred TUMOR     ok
+sample 31  TEST   label TUMOR  pred TUMOR     ok
+sample 32  train  label TUMOR  pred TUMOR     ok
+sample 33  TEST   label TUMOR  pred TUMOR     ok
+sample 34  train  label TUMOR  pred TUMOR     ok
+sample 35  train  label TUMOR  pred TUMOR     ok
+sample 36  train  label TUMOR  pred TUMOR     ok
+sample 37  train  label TUMOR  pred TUMOR     ok
+sample 38  train  label NORMAL pred NORMAL    ok
+sample 39  TEST   label TUMOR  pred TUMOR     ok
+sample 40  train  label TUMOR  pred TUMOR     ok
+sample 41  train  label NORMAL pred NORMAL    ok
+sample 42  TEST   label NORMAL pred NORMAL    ok
+sample 43  train  label TUMOR  pred TUMOR     ok
+sample 44  TEST   label TUMOR  pred NORMAL WRONG
+sample 45  train  label TUMOR  pred TUMOR     ok
+sample 46  train  label TUMOR  pred TUMOR     ok
+sample 47  train  label NORMAL pred NORMAL    ok
+sample 48  train  label TUMOR  pred NORMAL WRONG
+sample 49  TEST   label NORMAL pred NORMAL    ok
+sample 50  TEST   label NORMAL pred TUMOR  WRONG
+sample 51  train  label TUMOR  pred TUMOR     ok
+sample 52  TEST   label TUMOR  pred TUMOR     ok
+sample 53  TEST   label NORMAL pred NORMAL    ok
+sample 54  train  label NORMAL pred TUMOR  WRONG
+sample 55  train  label TUMOR  pred NORMAL WRONG
+sample 56  train  label TUMOR  pred TUMOR     ok
+sample 57  train  label TUMOR  pred TUMOR     ok
+sample 58  TEST   label TUMOR  pred TUMOR     ok
+sample 59  train  label NORMAL pred NORMAL    ok
+sample 60  train  label TUMOR  pred TUMOR     ok
+sample 61  train  label NORMAL pred NORMAL    ok
+--------------------------------------------------------------
+Bit-exact vs golden : 62 / 62
+TEST  accuracy      : 17 / 19  (TP 11 TN 6 FP 1 FN 1)
+TRAIN accuracy      : 40 / 43
+Latency             : 13534 cycles = 108272 ns @ 125 MHz
+RESULT: PASS
+tb/tb_colon_classifier_sv.sv:156: $finish called at 6713400000 (1ps)

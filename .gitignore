@@ -1,0 +1,10 @@
+*.vvp
+*.vcd
+__pycache__/
+*.pyc
+.Xil/
+*.jou
+*.log
+vivado_*/
+*.bit
+*.hwh

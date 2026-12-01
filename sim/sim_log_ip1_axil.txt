@@ -1,0 +1,80 @@
+T1  reset values
+T2  all 62 samples through DATA_IN
+  sample  0 TEST  label TUMOR  pred TUMOR  ok     compute 11535 cyc, total 22436 cyc  [stress]
+  sample  1 train label NORMAL pred NORMAL ok     compute 11535 cyc, total 22402 cyc  [stress]
+  sample  2 train label TUMOR  pred TUMOR  ok     compute 11535 cyc, total 22410 cyc  [stress]
+  sample  3 train label NORMAL pred NORMAL ok     compute 11535 cyc, total 19531 cyc          
+  sample  4 TEST  label TUMOR  pred TUMOR  ok     compute 11535 cyc, total 19531 cyc          
+  sample  5 train label NORMAL pred NORMAL ok     compute 11535 cyc, total 19531 cyc          
+  sample  6 train label TUMOR  pred TUMOR  ok     compute 11535 cyc, total 19531 cyc          
+  sample  7 TEST  label NORMAL pred NORMAL ok     compute 11535 cyc, total 22370 cyc  [stress]
+  sample  8 train label TUMOR  pred TUMOR  ok     compute 11535 cyc, total 19531 cyc          
+  sample  9 train label NORMAL pred NORMAL ok     compute 11535 cyc, total 19531 cyc          
+  sample 10 train label TUMOR  pred TUMOR  ok     compute 11535 cyc, total 19531 cyc          
+  sample 11 train label NORMAL pred NORMAL ok     compute 11535 cyc, total 19531 cyc          
+  sample 12 TEST  label TUMOR  pred TUMOR  ok     compute 11535 cyc, total 19531 cyc          
+  sample 13 train label NORMAL pred NORMAL ok     compute 11535 cyc, total 19531 cyc          
+  sample 14 train label TUMOR  pred TUMOR  ok     compute 11535 cyc, total 19531 cyc          
+  sample 15 train label NORMAL pred NORMAL ok     compute 11535 cyc, total 19531 cyc          
+  sample 16 train label TUMOR  pred TUMOR  ok     compute 11535 cyc, total 19531 cyc          
+  sample 17 TEST  label NORMAL pred NORMAL ok     compute 11535 cyc, total 19531 cyc          
+  sample 18 train label TUMOR  pred TUMOR  ok     compute 11535 cyc, total 19531 cyc          
+  sample 19 train label NORMAL pred NORMAL ok     compute 11535 cyc, total 19531 cyc          
+  sample 20 TEST  label TUMOR  pred TUMOR  ok     compute 11535 cyc, total 19531 cyc          
+  sample 21 TEST  label NORMAL pred NORMAL ok     compute 11535 cyc, total 19531 cyc          
+  sample 22 train label TUMOR  pred TUMOR  ok     compute 11535 cyc, total 19531 cyc          
+  sample 23 train label NORMAL pred NORMAL ok     compute 11535 cyc, total 19531 cyc          
+  sample 24 TEST  label TUMOR  pred TUMOR  ok     compute 11535 cyc, total 19531 cyc          
+  sample 25 train label TUMOR  pred TUMOR  ok     compute 11535 cyc, total 19531 cyc          
+  sample 26 train label TUMOR  pred TUMOR  ok     compute 11535 cyc, total 19531 cyc          
+  sample 27 train label TUMOR  pred TUMOR  ok     compute 11535 cyc, total 22432 cyc  [stress]
+  sample 28 TEST  label TUMOR  pred TUMOR  ok     compute 11535 cyc, total 19531 cyc          
+  sample 29 train label TUMOR  pred TUMOR  ok     compute 11535 cyc, total 19531 cyc          
+  sample 30 train label TUMOR  pred TUMOR  ok     compute 11535 cyc, total 19531 cyc          
+  sample 31 TEST  label TUMOR  pred TUMOR  ok     compute 11535 cyc, total 19531 cyc          
+  sample 32 train label TUMOR  pred TUMOR  ok     compute 11535 cyc, total 19531 cyc          
+  sample 33 TEST  label TUMOR  pred TUMOR  ok     compute 11535 cyc, total 19531 cyc          
+  sample 34 train label TUMOR  pred TUMOR  ok     compute 11535 cyc, total 19531 cyc          
+  sample 35 train label TUMOR  pred TUMOR  ok     compute 11535 cyc, total 19531 cyc          
+  sample 36 train label TUMOR  pred TUMOR  ok     compute 11535 cyc, total 19531 cyc          
+  sample 37 train label TUMOR  pred TUMOR  ok     compute 11535 cyc, total 19531 cyc          
+  sample 38 train label NORMAL pred NORMAL ok     compute 11535 cyc, total 19531 cyc          
+  sample 39 TEST  label TUMOR  pred TUMOR  ok     compute 11535 cyc, total 19531 cyc          
+  sample 40 train label TUMOR  pred TUMOR  ok     compute 11535 cyc, total 19531 cyc          
+  sample 41 train label NORMAL pred NORMAL ok     compute 11535 cyc, total 19531 cyc          
+  sample 42 TEST  label NORMAL pred NORMAL ok     compute 11535 cyc, total 19531 cyc          
+  sample 43 train label TUMOR  pred TUMOR  ok     compute 11535 cyc, total 19531 cyc          
+  sample 44 TEST  label TUMOR  pred NORMAL WRONG  compute 11535 cyc, total 19531 cyc          
+  sample 45 train label TUMOR  pred TUMOR  ok     compute 11535 cyc, total 19531 cyc          
+  sample 46 train label TUMOR  pred TUMOR  ok     compute 11535 cyc, total 19531 cyc          
+  sample 47 train label NORMAL pred NORMAL ok     compute 11535 cyc, total 22444 cyc  [stress]
+  sample 48 train label TUMOR  pred NORMAL WRONG  compute 11535 cyc, total 19531 cyc          
+  sample 49 TEST  label NORMAL pred NORMAL ok     compute 11535 cyc, total 19531 cyc          
+  sample 50 TEST  label NORMAL pred TUMOR  WRONG  compute 11535 cyc, total 19531 cyc          
+  sample 51 train label TUMOR  pred TUMOR  ok     compute 11535 cyc, total 19531 cyc          
+  sample 52 TEST  label TUMOR  pred TUMOR  ok     compute 11535 cyc, total 19531 cyc          
+  sample 53 TEST  label NORMAL pred NORMAL ok     compute 11535 cyc, total 19531 cyc          
+  sample 54 train label NORMAL pred TUMOR  WRONG  compute 11535 cyc, total 19531 cyc          
+  sample 55 train label TUMOR  pred NORMAL WRONG  compute 11535 cyc, total 19531 cyc          
+  sample 56 train label TUMOR  pred TUMOR  ok     compute 11535 cyc, total 19531 cyc          
+  sample 57 train label TUMOR  pred TUMOR  ok     compute 11535 cyc, total 19531 cyc          
+  sample 58 TEST  label TUMOR  pred TUMOR  ok     compute 11535 cyc, total 19531 cyc          
+  sample 59 train label NORMAL pred NORMAL ok     compute 11535 cyc, total 19531 cyc          
+  sample 60 train label TUMOR  pred TUMOR  ok     compute 11535 cyc, total 19531 cyc          
+  sample 61 train label NORMAL pred NORMAL ok     compute 11535 cyc, total 19531 cyc          
+T3  AW/W ordering and late BREADY
+T4  interrupt
+T5  soft reset while loading and while computing
+T6  DATA_IN write while the core is busy
+T7  DATA_IN timeout / ERR_OVERRUN
+--------------------------------------------------------------
+IP 1 (AXI4-Lite only)
+Bit-exact vs golden model (T2)  : 62 / 62 samples match
+Held-out TEST accuracy          : 17 / 19  (TP 11 TN 6 FP 1 FN 1)
+Train accuracy                  : 40 / 43
+Compute latency (LAT_COMPUTE)   : 11535 cycles = 115350 ns @ 100 MHz
+AXI4-Lite transactions          : 140712 writes, 15594 reads
+Checks                          : 408 run, 0 failed
+Protocol monitor violations     : 0
+RESULT: PASS
+axi/ip1_axil_only/tb/tb_colon_axil_ip.v:379: $finish called at 13813460000 (1ps)

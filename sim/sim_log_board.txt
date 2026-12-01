@@ -1,0 +1,8 @@
+press 0: LED pred=1 label=1 correct=1 test=1  RGB g=1 r=0 | golden pred=1
+press 1: LED pred=0 label=0 correct=1 test=0  RGB g=1 r=0 | golden pred=0
+press 2: LED pred=1 label=1 correct=1 test=0  RGB g=1 r=0 | golden pred=1
+press 3: LED pred=0 label=0 correct=1 test=0  RGB g=1 r=0 | golden pred=0
+press 4: LED pred=1 label=1 correct=1 test=1  RGB g=1 r=0 | golden pred=1
+press 5: LED pred=0 label=0 correct=1 test=0  RGB g=1 r=0 | golden pred=0
+BOARD TOP: PASS
+tb/tb_pynqz2_demo.v:34: $finish called at 651948000 (1ps)

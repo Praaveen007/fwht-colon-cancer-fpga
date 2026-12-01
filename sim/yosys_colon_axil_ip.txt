@@ -1,0 +1,158 @@
+
+8. Printing statistics.
+
+=== $paramod$004f96646be1a3339db33371cc99e6ebb7ebe78a\colon_classifier_top ===
+
+   Number of wires:                 30
+   Number of wire bits:            357
+   Number of public wires:          24
+   Number of public wire bits:     351
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                144
+     $paramod$6c5bcc3f6739dc2fafb9568e3e9d50ee199ba0a5\gnb_classifier      1
+     $paramod$76e011deb31f9aff0c22a8a2398baaa26250bbdc\feature_select      1
+     $paramod$ae9814fc5769b2c75e6d697764b0c7392ed8511d\fwht_engine      1
+     FDRE                          134
+     INV                             1
+     LUT2                            3
+     LUT3                            1
+     LUT4                            1
+     LUT5                            1
+
+=== $paramod$6c5bcc3f6739dc2fafb9568e3e9d50ee199ba0a5\gnb_classifier ===
+
+   Number of wires:                438
+   Number of wire bits:           3160
+   Number of public wires:          32
+   Number of public wire bits:     682
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:               1276
+     CARRY4                         98
+     DSP48E1                        10
+     FDRE                          447
+     INV                            41
+     LUT2                          237
+     LUT3                            1
+     LUT5                            1
+     LUT6                          270
+     MUXF7                         114
+     MUXF8                          57
+
+=== $paramod$76e011deb31f9aff0c22a8a2398baaa26250bbdc\feature_select ===
+
+   Number of wires:                190
+   Number of wire bits:            501
+   Number of public wires:          20
+   Number of public wire bits:     142
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                275
+     CARRY4                          2
+     FDRE                           56
+     FDSE                           16
+     INV                            44
+     LUT2                            7
+     LUT3                           25
+     LUT4                            7
+     LUT5                            7
+     LUT6                           89
+     MUXF7                          17
+     MUXF8                           5
+
+=== $paramod$adc105c499f7c73129eb6ee2e4e3509af39fce92\tdp_ram ===
+
+   Number of wires:                 21
+   Number of wire bits:            565
+   Number of public wires:           9
+   Number of public wire bits:     133
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  3
+     RAMB18E1                        3
+
+=== $paramod$ae9814fc5769b2c75e6d697764b0c7392ed8511d\fwht_engine ===
+
+   Number of wires:                124
+   Number of wire bits:            939
+   Number of public wires:          42
+   Number of public wire bits:     521
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                327
+     $paramod$adc105c499f7c73129eb6ee2e4e3509af39fce92\tdp_ram      2
+     CARRY4                         21
+     FDRE                           55
+     INV                             3
+     LUT2                           29
+     LUT3                           54
+     LUT4                           95
+     LUT5                           18
+     LUT6                           38
+     MUXF7                          12
+
+=== colon_axil_ip ===
+
+   Number of wires:                438
+   Number of wire bits:           1659
+   Number of public wires:          63
+   Number of public wire bits:     662
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                951
+     $paramod$004f96646be1a3339db33371cc99e6ebb7ebe78a\colon_classifier_top      1
+     BUFG                            1
+     CARRY4                         32
+     FDRE                          405
+     IBUF                           65
+     INV                           211
+     LUT2                           38
+     LUT3                            4
+     LUT4                            7
+     LUT5                           55
+     LUT6                           78
+     MUXF7                           9
+     MUXF8                           3
+     OBUF                           42
+
+=== design hierarchy ===
+
+   colon_axil_ip                     1
+     $paramod$004f96646be1a3339db33371cc99e6ebb7ebe78a\colon_classifier_top      1
+       $paramod$6c5bcc3f6739dc2fafb9568e3e9d50ee199ba0a5\gnb_classifier      1
+       $paramod$76e011deb31f9aff0c22a8a2398baaa26250bbdc\feature_select      1
+       $paramod$ae9814fc5769b2c75e6d697764b0c7392ed8511d\fwht_engine      1
+         $paramod$adc105c499f7c73129eb6ee2e4e3509af39fce92\tdp_ram      2
+
+   Number of wires:               1262
+   Number of wire bits:           7746
+   Number of public wires:         199
+   Number of public wire bits:    2624
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:               2973
+     BUFG                            1
+     CARRY4                        153
+     DSP48E1                        10
+     FDRE                         1097
+     FDSE                           16
+     IBUF                           65
+     INV                           300
+     LUT2                          314
+     LUT3                           85
+     LUT4                          110
+     LUT5                           82
+     LUT6                          475
+     MUXF7                         152
+     MUXF8                          65
+     OBUF                           42
+     RAMB18E1                        6
+
